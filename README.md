@@ -16,12 +16,15 @@ I build production Python services, large-scale scraping and data-processing pip
 
 ### Tech stack
 
-**Languages:** Python (asyncio, type hints, OOP) · SQL
-**Backend:** FastAPI · Pydantic · SQLAlchemy · Alembic · Celery · RabbitMQ · Kafka · REST / OpenAPI · JWT/OAuth2
-**Data & scraping:** Scrapy · Playwright · BeautifulSoup · Pandas · NumPy · ETL
-**Databases:** PostgreSQL · MySQL · MSSQL · Redis
-**Infra:** Docker · Kubernetes · AWS · GitLab CI/CD · GitHub Actions · Linux
-**Quality & observability:** Pytest · Ruff · mypy · Prometheus · Grafana · Kibana
+- **Programming:** Python (asyncio, type hints, OOP) · SQL · data structures & algorithms
+- **Backend:** FastAPI · REST APIs · OpenAPI (Swagger) · Pydantic · SQLAlchemy · Alembic · Celery · RabbitMQ · Kafka · JWT/OAuth2 authentication
+- **Databases:** PostgreSQL (query optimization, indexing, transactions) · MySQL · MSSQL · Redis
+- **Data processing & scraping:** XML/JSON/HTML feed parsing · ETL · Scrapy · Playwright · BeautifulSoup · Pandas · NumPy · proxy management
+- **Anti-bot & proxy management:** Cloudflare · anti-bot mitigation · proxy pools · IP rotation · session management · retry mechanisms · rate limiting
+- **Infrastructure & cloud:** Docker · Kubernetes · AWS · GitLab CI/CD · GitHub Actions · Git · Linux
+- **Testing & code quality:** Pytest (fixtures, parametrization, mocking) · unit & integration testing · test coverage · regression testing · data validation · Ruff · mypy · code review
+- **Observability:** Prometheus · Grafana · Kibana · structured logging · alerting · incident investigation
+- **AI & automation:** LLM APIs · prompt engineering · Slack, Jira & PagerDuty API integrations
 
 ### Projects
 
