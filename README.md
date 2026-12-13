@@ -1,7 +1,8 @@
 
 <h1 align="center">Nikita Hrychyna</h1>
 
-<h3 align="center">Python Backend Engineer | Data Engineering</h3>
+<h3 align="center">Python Software Engineer | Backend & Data Engineering
+</h3>
 
 <p align="center">
   Building production services, scalable data pipelines
